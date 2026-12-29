@@ -32,8 +32,6 @@ for 10+ countries. No signup. No watermarks. No data stored.
 
 ![PhotoGen Web UI Demo](samples/Web-UI-demo.png)
 
-https://github.com/user-attachments/assets/564aa3e6-de8d-40bb-81aa-8ddfce3dc8fe
-
 <br/>
 
 ## ✨ Features

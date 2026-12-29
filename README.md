@@ -98,10 +98,20 @@ graph LR
 
 | Requirement | Version |
 |---|---|
-| Python | 3.11+ |
-| Node.js | 18+ |
+| Docker | 20.10+ |
+| Docker Compose | 2.0+ |
+| Make | 4.3+ (optional, for make commands) |
 
-### Backend
+### Using Make commands
+
+```bash
+make up              # Start containers in detached mode
+make down            # Stop and remove containers
+make logs            # Show container logs
+make help            # Show this help message
+```
+
+### Local development (without Docker)
 
 ```bash
 cd backend
@@ -109,24 +119,23 @@ python3 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
 uvicorn app.main:app --reload --port 8000
-```
 
-> The ML model (~170MB BiRefNet) downloads automatically on first request.
-
-| | URL |
-|---|---|
-| API | http://localhost:8000 |
-| Docs | http://localhost:8000/docs |
-
-### Frontend
-
-```bash
+# In another terminal:
 cd frontend
 npm install
 npm run dev
 ```
 
-Open http://localhost:3000
+Open http://localhost:3000 for frontend and http://localhost:8000 for backend API.
+
+> The ML model (~170MB BiRefNet) downloads automatically on first request.
+
+| | URL |
+|---|---|
+| API (Docker) | http://localhost:7860 |
+| API (Local) | http://localhost:8000 |
+| Frontend (Docker) | http://localhost:3000 |
+| Frontend (Local) | http://localhost:3000 |
 
 <br/>
 

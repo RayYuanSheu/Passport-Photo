@@ -1,7 +1,8 @@
 import axios from 'axios'
 import type { FaceDetectResult, PhotoRequirements, PhotoSpec, ProcessOptions, ProcessResult } from './types'
 
-const BASE_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8000'
+// Default to same-origin so requests are proxied through Next.js rewrites.
+const BASE_URL = process.env.NEXT_PUBLIC_API_URL || ''
 
 const client = axios.create({ baseURL: BASE_URL })
 

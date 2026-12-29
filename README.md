@@ -87,7 +87,7 @@ graph TD
     B --> C[✂️ Background Removal]
     C --> D[📐 Auto-Crop]
     D --> E[🎨 Enhancement]
-    E --> F[💎 300 DPI Output]
+    E --> F[💎 300 / 600 DPI Output]
 ```
 
 <br/>

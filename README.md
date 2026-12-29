@@ -82,7 +82,7 @@ for 10+ countries. No signup. No watermarks. No data stored.
 ## 🔄 Processing Pipeline
 
 ```mermaid
-graph LR
+graph TD
     A[📷 Upload] --> B[🎯 Face Detection]
     B --> C[✂️ Background Removal]
     C --> D[📐 Auto-Crop]

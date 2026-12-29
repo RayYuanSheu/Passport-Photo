@@ -6,7 +6,7 @@
 
 <br/>
 
-# PhotoGen
+# Passport-Photo
 
 ### Your passport photo, done right. For free.
 
